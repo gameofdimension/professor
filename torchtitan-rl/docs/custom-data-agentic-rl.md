@@ -7,7 +7,7 @@ ReTool-style 复现（`lab/retool_math/`、`torchtitan/rl/examples/verifiers/ret
 
 ## 1. 架构与职责边界
 
-![Agentic RL architecture](../assets/images/agentic_rl_custom_dataset_architecture.png)
+![Agentic RL architecture](assets/agentic-rl-architecture.png)
 
 图中蓝色是任务侧需要实现或配置的部分（数据、taskset、reward、recipe、
 runner），白色虚线框是需要配置的 SIF 与 agent 工具；紫色/橙色/绿色分别是
